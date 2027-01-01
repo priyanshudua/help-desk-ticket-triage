@@ -1,10 +1,27 @@
-# IT service desk | Ticket triage and incident resolution
+# Jira Service Management | IT service desk lab
 
 [Open queue](https://github.com/priyanshudua/help-desk-ticket-triage/issues) · [Resolved incident](https://github.com/priyanshudua/help-desk-ticket-triage/issues/1) · [Jira import file](jira-tickets.csv)
 
-Four fictional incidents are tracked in GitHub Issues. The exercise covers intake, priority, escalation, user communication and closure. Jira Cloud import materials are included for a separate practice space. No customer data or live outage is involved.
+Four simulated incidents were entered in a restricted Jira Service Management space using the IT service management (Essentials) template. GitHub Issues contains public examples of the same cases. The two queues are maintained separately. All scenarios use fictional data.
 
-## Queue at a glance
+## Jira incident record
+
+| Jira key | Case | Priority | Status |
+| --- | --- | --- | --- |
+| ISDL-1 | HD-102 · Portal outage | Highest | Closed |
+| ISDL-2 | HD-103 · Locked account | High | Open |
+| ISDL-3 | HD-104 · Slow shared drive | Medium | Open |
+| ISDL-4 | HD-101 · Printer offline | Low | Open |
+
+**ISDL-1** moved from Open to Work in progress, then Resolved and Closed. Two internal notes recorded the simulated escalation and verification. Both departments had to complete a transaction before closure. The root cause remains unknown.
+
+**Reporting check.** The separate Resolution field displayed Unresolved after closure in this team-managed space. The table reports workflow status. Use a status filter to reproduce the queue counts.
+
+```jql
+project = ISDL AND status = Open ORDER BY priority DESC
+```
+
+## Public case walkthroughs
 
 | Ticket | Impact and urgency | Decision |
 | --- | --- | --- |
@@ -23,7 +40,9 @@ Four fictional incidents are tracked in GitHub Issues. The exercise covers intak
 
 Use the [intake form](https://github.com/priyanshudua/help-desk-ticket-triage/issues/new/choose) with fictional data. Record evidence and the next owner in a comment, then use the [handoff and closure checklist](runbook.md). Keep training cases separate from real support requests.
 
-## Jira Cloud
+## Reproduce in a separate practice space
+
+The existing lab was created directly in Jira. Avoid importing the CSV into that same space because it would duplicate the requests.
 
 The [CSV](jira-tickets.csv) contains the four initial requests. Use a dedicated practice space with [CSV import enabled](https://support.atlassian.com/jira-software-cloud/docs/create-issues-using-the-csv-importer/). Map Summary, Description and Priority, match the four priority values to your configuration and preview all rows before importing once. The file does not recreate comments or statuses.
 
