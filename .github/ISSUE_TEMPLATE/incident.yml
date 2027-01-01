@@ -1,0 +1,40 @@
+name: Service desk incident
+description: Report a fictional support scenario for training
+title: "[Lab] "
+body:
+  - type: markdown
+    attributes:
+      value: "Public training queue. Use fictional information only. Never include passwords or personal details."
+  - type: textarea
+    id: symptom
+    attributes:
+      label: What failed, and when?
+      description: Include expected and observed behaviour.
+    validations:
+      required: true
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Who is affected?
+      options:
+        - Individual
+        - Team
+        - Multiple departments or site
+    validations:
+      required: true
+  - type: dropdown
+    id: impact
+    attributes:
+      label: Can work continue?
+      options:
+        - Blocked
+        - Workaround available
+    validations:
+      required: true
+  - type: textarea
+    id: checks
+    attributes:
+      label: Checks performed and next action
+      description: Record evidence and how recovery will be verified.
+    validations:
+      required: true

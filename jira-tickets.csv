@@ -1,0 +1,5 @@
+Summary,Description,Priority
+[LAB HD-102] Portal unavailable,Simulated P1. Scope: site. Work blocked: True. First action: Confirm scope and notify incident lead.,Highest
+[LAB HD-103] Account locked,Simulated P2. Scope: individual. Work blocked: True. First action: Verify identity under the reset policy.,High
+[LAB HD-104] Shared drive slow,Simulated P3. Scope: team. Work blocked: False. First action: Compare access from two workstations.,Medium
+[LAB HD-101] Printer offline,Simulated P4. Scope: individual. Work blocked: False. First action: Check queue and offer a nearby printer.,Low
